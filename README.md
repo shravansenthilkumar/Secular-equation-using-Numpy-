@@ -1,4 +1,4 @@
-# Secular-equation-using-Numpy-
+# Secular-equation using Numpy
 Solving the secular equation any 2x2 and 3x3 matrix
 
 Algorithm: Find the Secular or Characteristic Equation of a Matrix
