@@ -19,3 +19,8 @@ working model:
 
 https://github.com/user-attachments/assets/37c33708-1375-4275-9a5b-98d75f5f1f9a
 
+Proof:
+<img width="914" height="1280" alt="WhatsApp Image 2026-12-26 at 10 15 08 PM" src="https://github.com/user-attachments/assets/a5da2e22-2430-49d9-8b4f-89b0395b09d1" />
+<img width="1004" height="1280" alt="WhatsApp Image 2026-12-26 at 10 15 08 PM (1)" src="https://github.com/user-attachments/assets/76224c0c-8c21-4342-8d71-c16c82f10ce0" />
+
+
