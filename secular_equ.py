@@ -22,7 +22,6 @@ if matrix.shape == (2,2):
     
     adia = -1 * dia
     adet = 1 * round(det)
-    print("----The Secular equation----")
     print("λ²",adia,"λ",adet,"=",0)
     
 elif matrix.shape == (3,3):
@@ -44,7 +43,6 @@ elif matrix.shape == (3,3):
     adia = -1 * round(dia)
     asdia = 1 * round(sdia)
     adet = -1 * round(det)
-    print("----The Secular equation----")
     print("λ³",adia,"λ²",asdia,"λ",adet,"=",0)
     
 else:
